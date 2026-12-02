@@ -1,0 +1,29 @@
+subset,check,result,detail
+FD001,2a train labels never exceed the cap,PASS,
+FD001,2a test labels are the TRUE RUL (not capped),PASS,
+FD001,2b no engine in both train and validation,PASS,80 train / 20 val engines
+FD001,"2d train sensors: mean 0, std 1",PASS,max|mean|=8e-13
+FD001,2c dropped sensors are quasi-constant,PASS,kept 14
+FD001,"2e window shape (n, 30, n_sensors)",PASS,
+FD001,2e one test window per test engine,PASS,
+FD002,2a train labels never exceed the cap,PASS,
+FD002,2a test labels are the TRUE RUL (not capped),PASS,
+FD002,2b no engine in both train and validation,PASS,208 train / 52 val engines
+FD002,"2d train sensors: mean 0, std 1",PASS,max|mean|=5e-13
+FD002,2c dropped sensors are quasi-constant,PASS,kept 14
+FD002,"2e window shape (n, 30, n_sensors)",PASS,
+FD002,2e one test window per test engine,PASS,
+FD003,2a train labels never exceed the cap,PASS,
+FD003,2a test labels are the TRUE RUL (not capped),PASS,
+FD003,2b no engine in both train and validation,PASS,80 train / 20 val engines
+FD003,"2d train sensors: mean 0, std 1",PASS,max|mean|=2e-12
+FD003,2c dropped sensors are quasi-constant,PASS,kept 15
+FD003,"2e window shape (n, 30, n_sensors)",PASS,
+FD003,2e one test window per test engine,PASS,
+FD004,2a train labels never exceed the cap,PASS,
+FD004,2a test labels are the TRUE RUL (not capped),PASS,
+FD004,2b no engine in both train and validation,PASS,199 train / 50 val engines
+FD004,"2d train sensors: mean 0, std 1",PASS,max|mean|=3e-13
+FD004,2c dropped sensors are quasi-constant,PASS,kept 14
+FD004,"2e window shape (n, 30, n_sensors)",PASS,
+FD004,2e one test window per test engine,PASS,
