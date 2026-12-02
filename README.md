@@ -1,5 +1,7 @@
 # Remaining Useful Life of jet engines: NASA C-MAPSS
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MageRickDavid/artificial-intelligence-project/blob/main/artificial_intelligence_project.ipynb)
+
 One notebook, **`CMAPSS_RUL_project.ipynb`**, compares **Random Forest, XGBoost, LSTM and GRU** for predicting how many cycles a turbofan engine has left before failure. It follows the team's 6-step plan:
 
 1. **EDA**: understand the data, plot the sensors, compare FD001–FD004
